@@ -1,0 +1,85 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../m9_privacy"
+		},
+		{
+			"path": "../phone"
+		},
+		{
+			"path": "../results"
+		},
+		{
+			"path": "../screenshots"
+		},
+		{
+			"path": "../scripts"
+		},
+		{
+			"path": "../sim"
+		},
+		{
+			"path": "../tests"
+		},
+		{
+			"path": "../tools"
+		},
+		{
+			"path": "../vectors"
+		},
+		{
+			"path": "../gateway"
+		},
+		{
+			"path": "../gradle"
+		},
+		{
+			"path": "../m0_transport"
+		},
+		{
+			"path": "../m1_identity"
+		},
+		{
+			"path": "../m2_parser"
+		},
+		{
+			"path": "../m3_verify"
+		},
+		{
+			"path": "../m4_hazard"
+		},
+		{
+			"path": "../m5_trust"
+		},
+		{
+			"path": "../m6_battery"
+		},
+		{
+			"path": "../m7_matching"
+		},
+		{
+			"path": "../m10_ux"
+		},
+		{
+			"path": "../m11_redteam"
+		},
+		{
+			"path": "../android"
+		},
+		{
+			"path": "../core"
+		},
+		{
+			"path": "../docs"
+		},
+		{
+			"path": "../frontend"
+		},
+		{
+			"path": "../QA"
+		}
+	]
+}
